@@ -1,12 +1,11 @@
-<h1 align="center">Hi 👋, I'm Aiman Shariff</h1>
-<h3 align="center">A Full-Stack Developer & Malware Analyst from India</h3>
+<h1 align="center">Hey there, I'm Aiman Shariff!</h1>
+<h3 align="center">An Applied AI/ML Developer from India</h3>
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif">
 
-- 🔭 I’m currently researching on **Deepfake AI Detection**
-- 🌱 I’m currently learning **Junit Testing with Springboot**
-- 💬 Ask me about **JAVA, Springboot & Cybersecurity!**
-- 📫 How to reach me **aimanshariff15@outlook.com**
+- 🔭 I’m currently researching on **Deepfake Detection Portal using Spatial & Temporal Deep Learning Architectures**
+- 🧪 I’m currently researching on **Deepfake Detection Techniques, Model Generalization & Synthetic Media**
+- 📫 How to reach me **aimanshariff04@gmail.com**
 - ⚡ Fun fact **I'm pretty good at chess, haha!**
 
 <h3 align="left">Connect with me:</h3>
