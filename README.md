@@ -1,27 +1,75 @@
-<h1 align="center">Hey there, I'm Aiman Shariff!</h1>
-<h3 align="center">An Applied AI/ML Developer from India</h3>
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif">
+<h1 align="center">Aiman Shariff</h1>
 
-- 🔭 I’m currently researching on **Deepfake Detection Portal using Spatial & Temporal Deep Learning Architectures**
-- 🧪 I’m currently researching on **Deepfake Detection Techniques, Model Generalization & Synthetic Media**
-- 📫 How to reach me **aimanshariff04@gmail.com**
-- ⚡ Fun fact **I'm pretty good at chess, haha!**
+<h3 align="center">
+  Computer Science Graduate | Applied AI/ML | Research & Development
+</h3>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/aimanshariff04" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aimanshariff04">
+    LinkedIn
+  </a>
+  &nbsp;·&nbsp;
+  <a href="mailto:aimanshariff04@gmail.com">
+    Email
+  </a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/aims04">
+    GitHub
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
+<img align="right" alt="Coding" width="360"
+src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif">
 
-<p align="left">
-<img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40"/>&nbsp;<img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="40" height="40"/>&nbsp;<img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" width="40" height="40"/>&nbsp;<img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" width="40" height="40"/>&nbsp;<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/>&nbsp;<img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="40" height="40"/>&nbsp;<img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40"/>&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>&nbsp;<img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="40" height="40"/>&nbsp;<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40"/>&nbsp;<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="40" height="40"/>&nbsp;<img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40" height="40"/>
+### About
+
+Computer Science graduate from Visvesvaraya Technological University (VTU), India, with an interest in applied artificial intelligence, machine learning, and intelligent systems.
+
+My work focuses on exploring practical applications of AI through research, experimentation, and software development. I am particularly interested in understanding how machine learning systems can become more robust, generalizable, and reliable.
+
+### Research Interests
+
+- Multimodal Deepfake Detection
+- Generative AI & Synthetic Media
+- Model Generalization and Robustness
+- Deep Learning and Representation Learning
+- Retrieval-Augmented Generation (RAG)
+
+### Selected Work
+
+**Generator-Agnostic Deepfake Detection**
+
+Exploring cross-generator generalization and robustness in synthetic media detection using frozen CLIP representations and multimodal learning approaches.
+
+**RoboMate – Intelligent Campus Assistant**
+
+Designed and developed an autonomous desk robot integrating Retrieval-Augmented Generation (RAG), speech processing, and locally deployed language models for campus assistance.
+
+**TextCloak – Accessible Reading Assistant**
+
+Developed a Chrome extension designed to improve reading accessibility through an ADHD-friendly reading experience.
+
+### Technologies & Tools
+
+**Languages:** Python, Java, C, C++, JavaScript
+
+**AI/ML:** PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, NumPy, Pandas
+
+**Development:** Spring Boot, Django, Flask, HTML, CSS
+
+**Tools & Infrastructure:** Git, Linux, MySQL, PostgreSQL, NGINX
+
+### Beyond Technology
+
+An occasional chess enthusiast, curious reader, and someone who enjoys exploring ideas beyond the boundaries of computer science.
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aims04&layout=compact&hide_border=true" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=aims04&show_icons=true&locale=en&layout=compact" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aims04&" />
+  <sub>Always learning. Always building. Always exploring.</sub>
 </p>
