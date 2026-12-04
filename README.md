@@ -1,4 +1,3 @@
-
 <h1 align="center">Aiman Shariff</h1>
 
 <h3 align="center">
@@ -7,15 +6,15 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aimanshariff04">
-    LinkedIn
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  &nbsp;·&nbsp;
+  &nbsp;
   <a href="mailto:aimanshariff04@gmail.com">
-    Email
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  &nbsp;·&nbsp;
+  &nbsp;
   <a href="https://github.com/aims04">
-    GitHub
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
@@ -67,7 +66,7 @@ I love to play chess and watch combat sports, and I like watching animes (Person
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aims04&layout=compact&hide_border=true" alt="Most Used Languages" />
+  <img src="./profile/top-langs.svg" alt="Most Used Languages" />
 </p>
 
 <p align="center">
