@@ -24,9 +24,9 @@ src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-
 
 ### About
 
-Computer Science graduate from Visvesvaraya Technological University (VTU), India, with an interest in applied artificial intelligence, machine learning, and intelligent systems.
+Hey I'm Aiman Shariff a Computer Science graduate from Visvesvaraya Technological University (VTU), India, with an interest in applied artificial intelligence, machine learning, and intelligent systems.
 
-My work focuses on exploring practical applications of AI through research, experimentation, and software development. I am particularly interested in understanding how machine learning systems can become more robust, generalizable, and reliable.
+My work focuses on exploring practical applications of AI through research, experimentation, and software development. I am particularly interested in understanding how ML systems can become more robust, generalizable, and reliable.
 
 ### Research Interests
 
@@ -58,11 +58,11 @@ Developed a Chrome extension designed to improve reading accessibility through a
 
 **Development:** Spring Boot, Django, Flask, HTML, CSS
 
-**Tools & Infrastructure:** Git, Linux, MySQL, PostgreSQL, NGINX
+**Tools & Infrastructure:** Git, Linux, MySQL, NGINX
 
 ### Beyond Technology
 
-An occasional chess enthusiast, curious reader, and someone who enjoys exploring ideas beyond the boundaries of computer science.
+I love to play chess and watch combat sports, and I like watching animes (Personal favourite: Attack on Titan) and read mangas(Hajime No Ippo)!
 
 ---
 
@@ -71,5 +71,5 @@ An occasional chess enthusiast, curious reader, and someone who enjoys exploring
 </p>
 
 <p align="center">
-  <sub>Always learning. Always building. Always exploring.</sub>
+  <sub>"If you think you have reached your ceiling, you have to surpass your limit right here and right now."-Yami Sukehiro.</sub>
 </p>
